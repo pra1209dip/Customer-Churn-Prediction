@@ -91,4 +91,4 @@ Submitted to: [@complexiota](https://github.com/complexiota)
 
 **Course:** Artificial Intelligence and Data Science
 
-**Activity:** Activity 1 – Regression Algorithms
+**Activity:** Activity 2 – Logistic Regression Algorithms
