@@ -77,3 +77,18 @@ The model estimates customer churn probability based on customer attributes, inc
 ## Conclusion
 
 The Logistic Regression model achieved 80.38% test accuracy and a ROC-AUC score of 0.8357, demonstrating good ability to distinguish between churn and non-churn customers.
+---
+
+## GitHub Submission
+
+Submitted to: [@complexiota](https://github.com/complexiota)
+
+## Author
+
+**Student Name:** Pradip Rajput
+
+**Roll Number:** AD3301
+
+**Course:** Artificial Intelligence and Data Science
+
+**Activity:** Activity 1 – Regression Algorithms
